@@ -1,0 +1,104 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "RÈGLES DE LA ROUTE",
+      "title": "Loi Montagne<br><span>t'es en règle ?</span>",
+      "subtitle": "Pneus hiver, chaînes, chaussettes : ce qu'il te faut pour monter au ski"
+    },
+    {
+      "type": "stats",
+      "title": "Les <span>chiffres</span>",
+      "cards": [
+        {
+          "label": "Période",
+          "value": "NOV. → MARS",
+          "note": "du 1er novembre au 31 mars, chaque hiver"
+        },
+        {
+          "label": "Départements",
+          "value": "34",
+          "note": "Alpes, Pyrénées, Massif central, Jura, Vosges, Corse"
+        },
+        {
+          "label": "Amende Loi Montagne",
+          "value": "0 €",
+          "note": "les 135 € annoncés attendent toujours leur décret"
+        },
+        {
+          "label": "Panneau B26 ignoré",
+          "value": "35 €",
+          "note": "amende forfaitaire, chaînes ordonnées sur route enneigée"
+        }
+      ]
+    },
+    {
+      "type": "pros",
+      "title": "Ce qui est <span>accepté</span>",
+      "items": [
+        {
+          "t": "4 pneus 3PMSF",
+          "d": "Logo montagne à 3 pics avec un flocon sur le flanc"
+        },
+        {
+          "t": "Chaînes ou chaussettes à bord",
+          "d": "De quoi équiper au moins 2 roues motrices"
+        },
+        {
+          "t": "Pneus 4 saisons",
+          "d": "Seulement s'ils portent aussi le logo 3PMSF"
+        },
+        {
+          "t": "Pneus à clous",
+          "d": "Dispensés de l'obligation"
+        }
+      ]
+    },
+    {
+      "type": "cons",
+      "title": "Les <span>pièges</span>",
+      "items": [
+        {
+          "t": "Pneus marqués M+S seuls",
+          "d": "Plus acceptés depuis le 1er novembre 2024"
+        },
+        {
+          "t": "Le panneau B26",
+          "d": "Là, les chaînes doivent être montées, pas juste dans le coffre"
+        },
+        {
+          "t": "La mauvaise taille",
+          "d": "Vérifie que tes chaînes vont à tes roues avant de partir"
+        },
+        {
+          "t": "Pas d'amende, pas de risque ?",
+          "d": "Faux : une route peut être fermée aux voitures non équipées"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "title": "Le <span>bon réflexe</span>",
+      "score": "3PMSF",
+      "text": "Regarde le flanc de tes pneus : pas de logo montagne-flocon, alors chaînes ou chaussettes dans le coffre.",
+      "for": "Toi qui montes en station pour les vacances : les chaussettes suffisent pour un usage occasionnel. Si tu y vas souvent, prends des pneus hiver ou des chaînes métalliques."
+    },
+    {
+      "type": "cta",
+      "question": "Tu montes au ski cet hiver ? Dis-nous où en commentaire"
+    }
+  ],
+  "sources": "Service-Public.fr (20/10/2026), Sécurité routière, ministère de l'Intérieur (réponses au Sénat du 12/02/2026 et à l'Assemblée nationale du 21/03/2023)",
+  "caption": "Loi Montagne 2026-2027 : pneus hiver ou chaînes obligatoires, ce que tu risques vraiment ❄️\n\nPneus 3PMSF, M+S, chaussettes à neige, panneau B26, amende de 135 €… On démêle tout avant les vacances au ski 👉\n\n🔖 Enregistre ce post avant de monter en station\n📤 Envoie-le au pote qui conduit pour les vacances",
+  "hashtags": [
+    "#loimontagne",
+    "#pneushiver",
+    "#chainesaneige",
+    "#chaussettesaneige",
+    "#vacancesauski",
+    "#codedelaroute",
+    "#jeuneconducteur",
+    "#legaragemalin"
+  ],
+  "status": "pending"
+}
