@@ -1,0 +1,104 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "FICHE MODÈLE",
+      "title": "Dacia<br><span>Sandero 2</span>",
+      "subtitle": "Le bon plan d'occasion pour ta première voiture ?"
+    },
+    {
+      "type": "stats",
+      "title": "L'<span>essentiel</span>",
+      "cards": [
+        {
+          "label": "Production",
+          "value": "2012 → 2020",
+          "note": "restylée fin 2016"
+        },
+        {
+          "label": "Ventes en France",
+          "value": "450 000",
+          "note": "environ : la Sandero la plus vendue"
+        },
+        {
+          "label": "Prix occasion (€)",
+          "value": "5 400 – 9 400",
+          "note": "moyenne des annonces, modèles 2012 à 2018"
+        },
+        {
+          "label": "Conso TCe 90",
+          "value": "4,9 – 6,2 L",
+          "note": "aux 100 km, en essence"
+        }
+      ]
+    },
+    {
+      "type": "pros",
+      "title": "Les <span>+</span>",
+      "items": [
+        {
+          "t": "Prix imbattable",
+          "d": "Spacieuse et moins chère qu'une Clio 4 du même âge"
+        },
+        {
+          "t": "Le 0.9 TCe 90",
+          "d": "Le moteur essence à viser, à l'aise même sur autoroute"
+        },
+        {
+          "t": "Entretien pas cher",
+          "d": "Mécanique Renault éprouvée, pièces faciles à trouver"
+        },
+        {
+          "t": "Le dCi 90",
+          "d": "Sobre et solide si tu fais beaucoup de route"
+        }
+      ]
+    },
+    {
+      "type": "cons",
+      "title": "À <span>vérifier</span>",
+      "items": [
+        {
+          "t": "Bruit de chaîne à froid",
+          "d": "Sur le 0.9 TCe : distribution à faire contrôler"
+        },
+        {
+          "t": "Blue dCi 2019-2020",
+          "d": "Conso d'huile et AdBlue fragile : préfère un dCi 90"
+        },
+        {
+          "t": "Boîte auto Easy-R",
+          "d": "Lente et embrayage fragile : essaie-la longuement"
+        },
+        {
+          "t": "Train avant et peinture",
+          "d": "Bruits et carrosserie fragile : inspecte bien"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "title": "Le <span>verdict</span>",
+      "score": "7",
+      "text": "Le choix malin pour un petit budget : beaucoup de voiture pour pas cher.",
+      "for": "Jeune conducteur qui veut une voiture simple et pas chère. Vise une version restylée (après 2016) en 0.9 TCe 90 boîte manuelle, avec carnet d'entretien complet."
+    },
+    {
+      "type": "cta",
+      "question": "Sandero ou Clio 4 pour ta première voiture ? Dis-le en commentaire"
+    }
+  ],
+  "sources": "L'argus (guide occasion Sandero II et article du 02/09/2026), Fiches-auto, AutoUncle (24/11/2026), Actu-automobile",
+  "caption": "Dacia Sandero 2 d'occasion : avis, fiabilité, prix et moteurs à éviter 🚗\n\nPrix moyen, conso, moteur à viser et pièges à repérer avant d'acheter : tout est dans le carrousel 👉\n\n🔖 Enregistre ce post pour ton prochain achat\n📤 Envoie-le à un pote qui cherche sa première voiture",
+  "hashtags": [
+    "#daciasandero",
+    "#sandero",
+    "#voitureoccasion",
+    "#premierevoiture",
+    "#jeuneconducteur",
+    "#conseilauto",
+    "#petitbudget",
+    "#legaragemalin"
+  ],
+  "status": "pending"
+}
