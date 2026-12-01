@@ -1,0 +1,104 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "COMPARATIF",
+      "title": "Tiers<br><span>ou tous<br>risques ?</span>",
+      "subtitle": "Quelle assurance pour ta première voiture ?"
+    },
+    {
+      "type": "stats",
+      "title": "Les <span>prix</span>",
+      "cards": [
+        {
+          "label": "Au tiers",
+          "value": "975 €",
+          "note": "par an en moyenne, jeune conducteur"
+        },
+        {
+          "label": "Vol-incendie",
+          "value": "1 319 €",
+          "note": "par an, le tiers étendu"
+        },
+        {
+          "label": "Tous risques",
+          "value": "1 945 €",
+          "note": "par an, 2 fois le prix du tiers"
+        },
+        {
+          "label": "Surprime 1re année",
+          "value": "+100 %",
+          "note": "maximum, 50 % après la conduite accompagnée"
+        }
+      ]
+    },
+    {
+      "type": "pros",
+      "title": "Le tiers <span>couvre</span>",
+      "items": [
+        {
+          "t": "Les dégâts que tu causes",
+          "d": "Autres voitures, piétons, tes passagers : c'est la responsabilité civile"
+        },
+        {
+          "t": "Le minimum légal",
+          "d": "Sans assurance : 750 € d'amende forfaitaire, jusqu'à 3 750 € au tribunal"
+        },
+        {
+          "t": "Accident non responsable",
+          "d": "Si l'autre est identifié, son assurance paie tes dégâts"
+        },
+        {
+          "t": "Ton budget",
+          "d": "Environ 2 fois moins cher que le tous risques"
+        }
+      ]
+    },
+    {
+      "type": "cons",
+      "title": "Il ne paie <span>pas</span>",
+      "items": [
+        {
+          "t": "Ta voiture si t'es en tort",
+          "d": "Accident responsable : les réparations sont pour toi"
+        },
+        {
+          "t": "Vol, incendie, pare-brise",
+          "d": "Il faut au moins un tiers étendu (vol-incendie)"
+        },
+        {
+          "t": "Délit de fuite, vandalisme",
+          "d": "Sans responsable identifié, tu paies tout"
+        },
+        {
+          "t": "Tes propres blessures",
+          "d": "Garantie du conducteur selon le contrat : vérifie-la"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "title": "Le <span>verdict</span>",
+      "score": "TIERS+",
+      "text": "Pour une première voiture d'occasion pas chère, le tiers étendu est souvent le bon compromis.",
+      "for": "Voiture récente, de valeur ou achetée à crédit : prends le tous risques. Vieille voiture qui vaut peu : le tiers simple peut suffire, avec le bris de glace en option."
+    },
+    {
+      "type": "cta",
+      "question": "Tiers, tiers étendu ou tous risques : t'as pris quoi ? Dis-le en commentaire"
+    }
+  ],
+  "sources": "lesfurets (prix moyens au 31/10/2026), Service-Public.fr (surprime jeune conducteur, défaut d'assurance), Légifrance (art. A121-1-1 du Code des assurances), Resilier.com, Selectra",
+  "caption": "Assurance jeune conducteur : tiers ou tous risques, que choisir et combien ça coûte en 2026 ? 🚗\n\nPrix moyens, surprime, ce que le tiers couvre (et ne couvre pas) : tout est dans le carrousel 👉\n\n🔖 Enregistre ce post avant de signer ton contrat\n📤 Envoie-le à un pote qui vient d'avoir son permis",
+  "hashtags": [
+    "#assurancejeuneconducteur",
+    "#assuranceauto",
+    "#jeuneconducteur",
+    "#premierevoiture",
+    "#permisdeconduire",
+    "#conseilauto",
+    "#petitbudget",
+    "#legaragemalin"
+  ],
+  "status": "pending"
+}
