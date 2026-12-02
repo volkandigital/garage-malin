@@ -1,0 +1,104 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "CONTRÔLE TECHNIQUE",
+      "title": "Évite la<br><span>contre-<br>visite</span>",
+      "subtitle": "Ce qui fait recaler 1 voiture sur 5, et comment l'éviter"
+    },
+    {
+      "type": "stats",
+      "title": "Les <span>chiffres</span>",
+      "cards": [
+        {
+          "label": "Recalées",
+          "value": "1 sur 5",
+          "note": "18,9 % de contre-visites en 2025"
+        },
+        {
+          "label": "Prix moyen",
+          "value": "78 €",
+          "note": "pour une citadine essence ou diesel"
+        },
+        {
+          "label": "Contre-visite",
+          "value": "2 mois",
+          "note": "pour réparer et repasser, de 10 à 45 €"
+        },
+        {
+          "label": "CT pas à jour",
+          "value": "135 €",
+          "note": "d'amende forfaitaire, jusqu'à 750 €"
+        }
+      ]
+    },
+    {
+      "type": "pros",
+      "title": "Vérifie <span>avant</span>",
+      "items": [
+        {
+          "t": "Tes phares",
+          "d": "Feu de croisement mal réglé : 4,9 % des voitures, 1re cause de contre-visite"
+        },
+        {
+          "t": "Tes pneus",
+          "d": "Usure au témoin, flanc abîmé ou pneu inadapté : contre-visite"
+        },
+        {
+          "t": "Tes feux stop",
+          "d": "Freine pendant qu'un pote regarde derrière : 2 % des voitures recalées"
+        },
+        {
+          "t": "Tes voyants",
+          "d": "Moteur, ABS ou airbag allumé au tableau de bord : contre-visite"
+        }
+      ]
+    },
+    {
+      "type": "cons",
+      "title": "Les <span>pièges</span>",
+      "items": [
+        {
+          "t": "La défaillance critique",
+          "d": "Le CT n'est valable que le jour même : répare avant de rouler"
+        },
+        {
+          "t": "Les fuites",
+          "d": "Huile ou liquide qui forme des gouttes : contre-visite"
+        },
+        {
+          "t": "Le rappel airbag Takata",
+          "d": "Depuis 2026, un rappel « stop drive » non fait : contre-visite"
+        },
+        {
+          "t": "La fumée du diesel",
+          "d": "Opacité trop forte : 2,1 % des voitures recalées"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "title": "Le <span>verdict</span>",
+      "score": "CHECK",
+      "text": "Les 1res causes sont des trucs simples : phares, pneus, feux. Fais le tour de ta voiture la veille.",
+      "for": "Toute voiture qui approche ses 4 ans : 1er CT dans les 6 mois avant ses 4 ans, puis tous les 2 ans. Pas de convocation, c'est à toi d'y penser."
+    },
+    {
+      "type": "cta",
+      "question": "T'es déjà passé en contre-visite ? Raconte pourquoi en commentaire"
+    }
+  ],
+  "sources": "UTAC-OTC via Auto Infos (taux 2025), DEKRA via Roole (causes de contre-visite 2025), Service-Public.fr (règles, vérifié le 01/01/2026), Groupama (prix 2026), DREAL Centre-Val de Loire (changements 2026)",
+  "caption": "Contrôle technique : comment éviter la contre-visite, prix et points à vérifier en 2026 🚗\n\n1 voiture sur 5 est recalée, souvent pour des phares mal réglés ou des pneus usés. La check-list est dans le carrousel 👉\n\n🔖 Enregistre ce post avant ton prochain CT\n📤 Envoie-le à un pote dont la voiture a bientôt 4 ans",
+  "hashtags": [
+    "#controletechnique",
+    "#contrevisite",
+    "#jeuneconducteur",
+    "#entretienvoiture",
+    "#premierevoiture",
+    "#conseilauto",
+    "#astuceauto",
+    "#legaragemalin"
+  ],
+  "status": "pending"
+}
