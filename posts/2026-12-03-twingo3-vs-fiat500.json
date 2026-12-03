@@ -1,0 +1,105 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "COMPARATIF",
+      "title": "Twingo 3<br><span>vs 500</span>",
+      "subtitle": "Quelle petite citadine d'occasion pour ta première voiture ?"
+    },
+    {
+      "type": "stats",
+      "title": "Le <span>match</span>",
+      "cards": [
+        {
+          "label": "Twingo 3",
+          "value": "2014 → 2024",
+          "note": "moteur à l'arrière, restylée en 2019"
+        },
+        {
+          "label": "Twingo : bon moteur",
+          "value": "TCe 90",
+          "note": "essence turbo, en boîte manuelle"
+        },
+        {
+          "label": "500 : bon moteur",
+          "value": "1.2 69 ch",
+          "note": "le plus courant en occasion"
+        },
+        {
+          "label": "500 : le piège",
+          "value": "Multijet",
+          "note": "diesel : 13 pannes moteur sur 45 avis"
+        }
+      ]
+    },
+    {
+      "type": "pros",
+      "title": "Les <span>+</span>",
+      "items": [
+        {
+          "t": "Twingo : ultra maniable",
+          "d": "Braquage très court : tu te gares partout en ville"
+        },
+        {
+          "t": "Twingo : le TCe 90",
+          "d": "Plus vif que le SCe 70, conseillé par L'argus"
+        },
+        {
+          "t": "500 : le 1.2 69 ch",
+          "d": "Simple et suffisant pour la ville"
+        },
+        {
+          "t": "500 : énorme choix",
+          "d": "Plus de 90 000 vendues en France dès 2013"
+        }
+      ]
+    },
+    {
+      "type": "cons",
+      "title": "Les <span>pièges</span>",
+      "items": [
+        {
+          "t": "Twingo avant 04/2018",
+          "d": "Chaîne de distribution qui s'allonge : écoute le moteur"
+        },
+        {
+          "t": "Twingo SCe 70",
+          "d": "Relances poussives : évite si tu fais de la route"
+        },
+        {
+          "t": "500 boîte Dualogic",
+          "d": "À-coups ou point mort en roulant : passe ton chemin"
+        },
+        {
+          "t": "500 diesel Multijet",
+          "d": "Filtre à particules et casse si tu roules surtout en ville"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "title": "Le <span>verdict</span>",
+      "score": "TWINGO",
+      "text": "Plus maniable, moteur TCe plus vif, moins de pièges. La 500 reste un bon plan en 1.2 69 ch manuelle.",
+      "for": "Tu roules surtout en ville. Si tu emmènes souvent 3 potes, aucune des deux : places arrière étroites."
+    },
+    {
+      "type": "cta",
+      "question": "Team Twingo ou team 500 ? Dis-le en commentaire"
+    }
+  ],
+  "sources": "L'argus (guide occasion Renault Twingo III, avis fiabilité), L'argus (Voiture d'occasion : quelle Fiat 500 acheter ?), Fiches-auto.fr (fiabilité Fiat 500, 331 témoignages)",
+  "caption": "Twingo 3 ou Fiat 500 d'occasion : quelle première voiture pour un jeune conducteur ? 🚗\n\nDeux citadines parfaites pour la ville, mais pas les mêmes pièges : chaîne de distribution sur les Twingo d'avant 2018, boîte Dualogic et diesel Multijet sur la 500. Le match est dans le carrousel 👉\n\n🔖 Enregistre ce post avant d'acheter ta première voiture\n📤 Envoie-le à un pote qui hésite entre les deux",
+  "hashtags": [
+    "#twingo",
+    "#fiat500",
+    "#voitureoccasion",
+    "#premierevoiture",
+    "#jeuneconducteur",
+    "#citadine",
+    "#conseilauto",
+    "#astuceauto",
+    "#legaragemalin"
+  ],
+  "status": "pending"
+}
