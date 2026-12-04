@@ -1,0 +1,104 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "FICHE MOTO A2",
+      "title": "Honda<br><span>CB500F</span>",
+      "subtitle": "La première moto A2 la plus raisonnable du marché ?"
+    },
+    {
+      "type": "stats",
+      "title": "L'<span>essentiel</span>",
+      "cards": [
+        {
+          "label": "Moteur",
+          "value": "471 cm³",
+          "note": "Bicylindre en ligne, refroidi par liquide"
+        },
+        {
+          "label": "Puissance",
+          "value": "47,5 ch",
+          "note": "35 kW d'origine : pile la limite du A2"
+        },
+        {
+          "label": "Poids",
+          "value": "189 kg",
+          "note": "tous pleins faits (dès 2019)"
+        },
+        {
+          "label": "Conso",
+          "value": "3,4 L",
+          "note": "aux 100 km selon Honda (cycle WMTC)"
+        }
+      ]
+    },
+    {
+      "type": "pros",
+      "title": "Les <span>+</span>",
+      "items": [
+        {
+          "t": "A2 sans bridage",
+          "d": "35 kW d'origine : rien à débrider après ton A2"
+        },
+        {
+          "t": "Selle à 785 mm",
+          "d": "Tu poses les pieds facilement quand tu débutes"
+        },
+        {
+          "t": "Très sobre",
+          "d": "3,4 L/100 km et un réservoir d'environ 17 L"
+        },
+        {
+          "t": "Dès le millésime 2022",
+          "d": "Fourche inversée et double disque avant"
+        }
+      ]
+    },
+    {
+      "type": "cons",
+      "title": "À <span>vérifier</span>",
+      "items": [
+        {
+          "t": "Corrosion",
+          "d": "Regarde le support de phare et le té inférieur"
+        },
+        {
+          "t": "Chaîne et pignons",
+          "d": "Usure à contrôler, demande s'ils ont été changés"
+        },
+        {
+          "t": "Freinage 2019-2021",
+          "d": "Un seul disque avant : moins mordant que la 2022"
+        },
+        {
+          "t": "Peu de punch",
+          "d": "Juste pour doubler sur voie rapide, selle dure"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "title": "Le <span>verdict</span>",
+      "score": "8",
+      "text": "Facile, sobre et A2 d'origine : le choix sans prise de tête pour débuter.",
+      "for": "Jeune permis A2 qui roule surtout en ville et sur route. Vise une 2022 ou plus récente pour les freins et la fourche."
+    },
+    {
+      "type": "cta",
+      "question": "CB500F ou MT-07 pour ton A2 ? Dis-le en commentaire"
+    }
+  ],
+  "sources": "Motoplanete (fiches Honda CB 500 F 2021 et 2022), Motorcycle News (essai et avis propriétaires CB500F 2019-2021), Le Repaire des Motards (fiche technique CB 500 F)",
+  "caption": "Honda CB500F occasion pour le permis A2 : la bonne première moto ? 🏍️\n\n35 kW d'origine donc aucun bridage, 3,4 L/100 km et une selle basse. Mais attention à la corrosion, à la chaîne et au simple disque avant des 2019-2021. Tout est dans le carrousel 👉\n\n🔖 Enregistre ce post pour ton prochain achat\n📤 Envoie-le à un pote qui passe son permis moto",
+  "hashtags": [
+    "#cb500f",
+    "#hondacb500f",
+    "#permisa2",
+    "#motoa2",
+    "#jeunemotard",
+    "#premieremoto",
+    "#motooccasion",
+    "#legaragemalin"
+  ],
+  "status": "pending"
+}
