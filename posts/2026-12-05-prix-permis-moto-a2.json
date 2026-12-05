@@ -1,0 +1,104 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "VRAIS COÛTS",
+      "title": "Permis A2<br><span>le vrai prix</span>",
+      "subtitle": "Combien coûte vraiment ton permis moto en 2026 ?"
+    },
+    {
+      "type": "stats",
+      "title": "Les <span>chiffres</span>",
+      "cards": [
+        {
+          "label": "Forfait A2",
+          "value": "964 €",
+          "note": "prix moyen 2026 en moto-école (Club Rousseau)"
+        },
+        {
+          "label": "Heure en plus",
+          "value": "40 à 60 €",
+          "note": "selon la moto-école, à chaque heure"
+        },
+        {
+          "label": "Code moto (ETM)",
+          "value": "30 €",
+          "note": "à chaque passage, 71,7 % de réussite en 2025"
+        },
+        {
+          "label": "Plateau A2",
+          "value": "61,8 %",
+          "note": "de réussite en 2025 : l'épreuve qui recale le plus"
+        }
+      ]
+    },
+    {
+      "type": "pros",
+      "title": "Les <span>bons plans</span>",
+      "items": [
+        {
+          "t": "Permis à 1 € par jour",
+          "d": "Valable pour le A2 : prêt à taux zéro de 600 à 1 200 €, de 15 à 25 ans"
+        },
+        {
+          "t": "Déjà le A1 ?",
+          "d": "15 h de formation minimum au lieu de 20 h"
+        },
+        {
+          "t": "Code valable 5 ans",
+          "d": "Une fois l'ETM en poche, tu as 5 ans pour avoir le reste"
+        },
+        {
+          "t": "Passage au A sans examen",
+          "d": "Après 2 ans de A2 : une formation de 7 h, et c'est tout"
+        }
+      ]
+    },
+    {
+      "type": "cons",
+      "title": "Les <span>pièges</span>",
+      "items": [
+        {
+          "t": "Le forfait de 20 h",
+          "d": "8 h sur piste + 12 h sur route : c'est le minimum légal"
+        },
+        {
+          "t": "Le plateau",
+          "d": "Près de 4 candidats A2 sur 10 échouent : chaque échec, c'est des heures en plus"
+        },
+        {
+          "t": "L'équipement",
+          "d": "Casque, gants homologués, blouson, pantalon, chaussures montantes : sinon pas d'examen"
+        },
+        {
+          "t": "Le code repayé",
+          "d": "30 € à chaque nouvelle tentative de l'ETM"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "title": "Le <span>budget plancher</span>",
+      "score": "1 144 €",
+      "text": "Forfait moyen 964 € + code 30 € + 150 € d'équipement d'entrée de gamme, sans aucune heure en plus.",
+      "for": "Toi qui t'inscris : demande le prix de l'heure en plus avant de signer, et achète ton équipement dès la première leçon."
+    },
+    {
+      "type": "cta",
+      "question": "Plateau du premier coup ou pas ? Raconte en commentaire"
+    }
+  ],
+  "sources": "Service-Public.fr (permis A2, permis A), Codes Rousseau (tarifs Club Rousseau 2026), economie.gouv.fr (permis à 1 € par jour), Légifrance (arrêté du 23 avril 2012), Digischool (prix des heures et de l'équipement, taux de réussite 2025 de la Sécurité routière)",
+  "caption": "Prix du permis moto A2 en 2026 : combien ça coûte vraiment ? 🏍️\n\nForfait, heures en plus, code moto, équipement obligatoire et plateau qui recale près de 4 candidats sur 10… Le vrai budget est dans le carrousel 👉\n\n🔖 Enregistre ce post avant de t'inscrire en moto-école\n📤 Envoie-le à un pote qui veut passer son permis moto",
+  "hashtags": [
+    "#permisa2",
+    "#permismoto",
+    "#prixpermis",
+    "#motoecole",
+    "#codemoto",
+    "#permisa1euro",
+    "#jeunemotard",
+    "#legaragemalin"
+  ],
+  "status": "pending"
+}
