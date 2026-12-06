@@ -1,0 +1,104 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "RÈGLES DE LA ROUTE",
+      "title": "Permis probatoire<br><span>les règles</span>",
+      "subtitle": "Points, vitesse, alcool, A : ce qui change pour toi pendant 3 ans"
+    },
+    {
+      "type": "stats",
+      "title": "Les <span>chiffres</span>",
+      "cards": [
+        {
+          "label": "Capital de départ",
+          "value": "6 POINTS",
+          "note": "12 au bout de 3 ans sans infraction (2 ans en conduite accompagnée)"
+        },
+        {
+          "label": "Alcool max",
+          "value": "0,2 g/l",
+          "note": "de sang, soit 0,10 mg/l d'air expiré"
+        },
+        {
+          "label": "Sur autoroute",
+          "value": "110 km/h",
+          "note": "100 sur les 2x2 voies, 80 sur les autres routes"
+        },
+        {
+          "label": "Oubli du A",
+          "value": "35 €",
+          "note": "amende forfaitaire, sans retrait de points"
+        }
+      ]
+    },
+    {
+      "type": "pros",
+      "title": "Les <span>bons plans</span>",
+      "items": [
+        {
+          "t": "La formation complémentaire",
+          "d": "7 h entre le 6e et le 12e mois : ton probatoire passe de 3 à 2 ans"
+        },
+        {
+          "t": "+2 points par an",
+          "d": "Sans infraction, tu montes à 12 points en 3 ans"
+        },
+        {
+          "t": "Conduite accompagnée",
+          "d": "+3 points par an : 12 points en 2 ans seulement"
+        },
+        {
+          "t": "Un retrait n'est pas définitif",
+          "d": "2 ans sans infraction et tes points perdus reviennent (3 ans pour un délit ou une grosse contravention)"
+        }
+      ]
+    },
+    {
+      "type": "cons",
+      "title": "Les <span>pièges</span>",
+      "items": [
+        {
+          "t": "L'alcool, même un peu",
+          "d": "Dès 0,2 g/l : 135 € et 6 points retirés"
+        },
+        {
+          "t": "6 points en moins la 1re année",
+          "d": "Avec 6 points au compteur, ton permis est invalidé"
+        },
+        {
+          "t": "La moindre infraction à points",
+          "d": "Elle bloque ton bonus de points annuel"
+        },
+        {
+          "t": "Rouler comme les autres",
+          "d": "Eux sont à 130 sur autoroute, toi à 110 maximum"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "title": "Le <span>bon réflexe</span>",
+      "score": "0 VERRE",
+      "text": "Si tu conduis, tu ne bois pas. Pas même un verre.",
+      "for": "Toi qui as ton permis depuis moins de 3 ans : pour les soirées de fin d'année, désigne un conducteur qui ne boit pas ou dors sur place."
+    },
+    {
+      "type": "cta",
+      "question": "Il te reste combien de temps de probatoire ? Dis-le en commentaire"
+    }
+  ],
+  "sources": "Service-Public.fr (permis probatoire, vitesse au volant, alcool au volant ; 2025-2026), Code de la route (art. R413-5), Actiroute (défaut de signe A)",
+  "caption": "Permis probatoire 2026 : points, vitesse, alcool, les règles du jeune conducteur 🚗\n\n6 points au départ, 110 sur autoroute, 0,2 g/l d'alcool, le A à l'arrière et la formation qui raccourcit ton probatoire d'un an… Tout ce qu'il faut savoir dans le carrousel 👉\n\n🔖 Enregistre ce post si tu viens d'avoir ton permis\n📤 Envoie-le au pote qui vient de le décrocher",
+  "hashtags": [
+    "#permisprobatoire",
+    "#jeuneconducteur",
+    "#permisdeconduire",
+    "#codedelaroute",
+    "#permisapoints",
+    "#alcoolauvolant",
+    "#nouveauconducteur",
+    "#legaragemalin"
+  ],
+  "status": "pending"
+}
