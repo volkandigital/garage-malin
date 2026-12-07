@@ -1,0 +1,104 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "FICHE MODÈLE",
+      "title": "Toyota<br><span>Yaris 3</span>",
+      "subtitle": "La citadine hybride d'occasion idéale pour ta première voiture ?"
+    },
+    {
+      "type": "stats",
+      "title": "L'<span>essentiel</span>",
+      "cards": [
+        {
+          "label": "Production",
+          "value": "2011 → 2020",
+          "note": "fabriquée en France, à Onnaing (Nord)"
+        },
+        {
+          "label": "Prix occasion (€)",
+          "value": "8 000 – 16 500",
+          "note": "ordre de grandeur, du 1.0 de 2011 à l'hybride de 2020"
+        },
+        {
+          "label": "Conso hybride",
+          "value": "≈ 5 L",
+          "note": "aux 100 km selon les propriétaires, plus de 6 L sur autoroute"
+        },
+        {
+          "label": "Coffre",
+          "value": "286 L",
+          "note": "pour seulement 3,89 m de long"
+        }
+      ]
+    },
+    {
+      "type": "pros",
+      "title": "Les <span>+</span>",
+      "items": [
+        {
+          "t": "L'hybride 100h",
+          "d": "Sobre en ville et peu de pannes signalées par les propriétaires"
+        },
+        {
+          "t": "Boîte auto de série en hybride",
+          "d": "Parfaite en ville, et OK si tu as un permis boîte auto"
+        },
+        {
+          "t": "Compacte mais habitable",
+          "d": "Facile à garer, et de la place à l'arrière"
+        },
+        {
+          "t": "Bien équipée",
+          "d": "Équipement complet dès la finition Active"
+        }
+      ]
+    },
+    {
+      "type": "cons",
+      "title": "À <span>vérifier</span>",
+      "items": [
+        {
+          "t": "Le 1.4 D-4D diesel",
+          "d": "Boîte de vitesses fragile et filtre à particules qui s'encrasse : évite-le"
+        },
+        {
+          "t": "Le 1.33 essence",
+          "d": "Consommation d'huile signalée : contrôle le niveau et les factures"
+        },
+        {
+          "t": "L'embrayage",
+          "d": "Usure précoce signalée sur le 1.0 et le diesel"
+        },
+        {
+          "t": "Sur l'hybride",
+          "d": "Câble haute tension et roulements arrière : regarde le dernier contrôle technique"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "title": "Le <span>verdict</span>",
+      "score": "8",
+      "text": "La citadine fiable et sobre, surtout en version hybride.",
+      "for": "Jeune conducteur qui roule surtout en ville. Vise une hybride restylée (après 2014) avec carnet d'entretien complet, et fuis le 1.4 D-4D."
+    },
+    {
+      "type": "cta",
+      "question": "Yaris hybride ou Clio 4 pour ta première voiture ? Dis-le en commentaire"
+    }
+  ],
+  "sources": "Caradisiac (maxi-fiche fiabilité Yaris 3), Fiches-auto (fiabilité et essai 1.5 hybride 100 ch, avis propriétaires), Autocopilot (prix VO, mai 2026), L'argus (fiche Yaris III)",
+  "caption": "Toyota Yaris 3 d'occasion : avis, fiabilité, prix et moteurs à éviter 🚗\n\nHybride, essence ou diesel ? Prix, conso réelle, moteur à viser et pièges à repérer avant d'acheter : tout est dans le carrousel 👉\n\n🔖 Enregistre ce post pour ton prochain achat\n📤 Envoie-le à un pote qui cherche sa première voiture",
+  "hashtags": [
+    "#toyotayaris",
+    "#yarishybride",
+    "#voitureoccasion",
+    "#premierevoiture",
+    "#jeuneconducteur",
+    "#conseilauto",
+    "#voiturehybride",
+    "#legaragemalin"
+  ],
+  "status": "pending"
+}
