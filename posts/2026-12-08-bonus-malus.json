@@ -1,0 +1,104 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "BUDGET",
+      "title": "Bonus<br><span>malus</span>",
+      "subtitle": "Comment ton coefficient fait monter ou baisser le prix de ton assurance"
+    },
+    {
+      "type": "stats",
+      "title": "Les <span>règles</span>",
+      "cards": [
+        {
+          "label": "Au départ",
+          "value": "1,00",
+          "note": "ton coefficient à ton premier contrat"
+        },
+        {
+          "label": "Année sans sinistre",
+          "value": "− 5 %",
+          "note": "ton coefficient est multiplié par 0,95"
+        },
+        {
+          "label": "Accident responsable",
+          "value": "+ 25 %",
+          "note": "par accident, + 12,5 % si tu es à moitié responsable"
+        },
+        {
+          "label": "Bonus maximum",
+          "value": "0,50",
+          "note": "soit − 50 %, atteint après 13 ans sans accident responsable"
+        }
+      ]
+    },
+    {
+      "type": "pros",
+      "title": "Ce qui <span>t'aide</span>",
+      "items": [
+        {
+          "t": "Pas de malus pour tout",
+          "d": "Vol, incendie ou bris de glace ne font pas monter ton coefficient"
+        },
+        {
+          "t": "Le malus s'efface",
+          "d": "2 ans de suite sans accident responsable : retour à 1, quel que soit ton malus"
+        },
+        {
+          "t": "Ton bonus te suit",
+          "d": "Il est transféré si tu changes de voiture ou d'assureur"
+        },
+        {
+          "t": "Le 1er accident pardonné",
+          "d": "À 0,50 depuis au moins 3 ans, ton prochain accident ne donne pas de malus"
+        }
+      ]
+    },
+    {
+      "type": "cons",
+      "title": "Les <span>pièges</span>",
+      "items": [
+        {
+          "t": "Les accidents se cumulent",
+          "d": "2 accidents responsables la même année : coefficient de 1,56"
+        },
+        {
+          "t": "Un malus plafonné à 3,50",
+          "d": "Soit jusqu'à 3,5 fois le tarif de référence de ton assureur"
+        },
+        {
+          "t": "Le bonus monte lentement",
+          "d": "Il faut 13 ans sans accident responsable pour arriver au bonus maximum"
+        },
+        {
+          "t": "Le relevé d'informations",
+          "d": "Ton assureur te le donne chaque année : garde-le, il est indispensable pour en changer"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "title": "Le <span>verdict</span>",
+      "score": "0,50",
+      "text": "Le bonus max divise par 2 ton tarif de référence : il se gagne en roulant sans accident responsable.",
+      "for": "Jeune conducteur : chaque année sans accident responsable baisse ton coefficient de 5 %. Vérifie-le sur ton relevé d'informations avant de comparer les assurances."
+    },
+    {
+      "type": "cta",
+      "question": "C'est quoi ton coefficient ? Dis-le en commentaire"
+    }
+  ],
+  "sources": "Service-Public.fr (fiche F2655 « Bonus-malus dans l'assurance automobile », coefficients et relevé d'informations), INC (fiche bonus-malus), Code des assurances (clause type, art. A121-1)",
+  "caption": "Bonus-malus assurance auto : comment ça marche, calcul du coefficient et malus jeune conducteur 🚗\n\nCombien tu gagnes par année sans accident, combien te coûte un accident responsable, et les sinistres qui ne donnent pas de malus : tout est dans le carrousel 👉\n\n🔖 Enregistre ce post pour ton prochain devis d'assurance\n📤 Envoie-le à un pote qui vient d'avoir son permis",
+  "hashtags": [
+    "#bonusmalus",
+    "#assuranceauto",
+    "#jeuneconducteur",
+    "#assurancejeuneconducteur",
+    "#permisdeconduire",
+    "#conseilauto",
+    "#budgetauto",
+    "#legaragemalin"
+  ],
+  "status": "pending"
+}
