@@ -1,0 +1,104 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "ENTRETIEN",
+      "title": "Batterie<br><span>à plat</span>",
+      "subtitle": "Comment éviter la panne au premier matin de gel"
+    },
+    {
+      "type": "stats",
+      "title": "Les <span>chiffres</span>",
+      "cards": [
+        {
+          "label": "Pannes",
+          "value": "45 %",
+          "note": "des dépannages de l'ADAC (Allemagne) en 2025 : la batterie"
+        },
+        {
+          "label": "Durée de vie",
+          "value": "4 à 5 ans",
+          "note": "en moyenne, après il faut la surveiller"
+        },
+        {
+          "label": "Batterie chargée",
+          "value": "12,6 V",
+          "note": "moteur éteint, mesuré au multimètre"
+        },
+        {
+          "label": "Moteur tournant",
+          "value": "13,7 à 14,7 V",
+          "note": "la plage normale quand elle se recharge"
+        }
+      ]
+    },
+    {
+      "type": "pros",
+      "title": "Les bons <span>réflexes</span>",
+      "items": [
+        {
+          "t": "Fais des trajets plus longs",
+          "d": "Que des petits trajets en ville ? Roule plus longtemps de temps en temps pour la recharger"
+        },
+        {
+          "t": "Coupe les accessoires",
+          "d": "Par temps négatif, laisse sièges chauffants et équipements non essentiels éteints au départ"
+        },
+        {
+          "t": "Nettoie les cosses",
+          "d": "Bornes oxydées ou desserrées : brosse-les et resserre-les"
+        },
+        {
+          "t": "Recharge-la si tu roules peu",
+          "d": "Voiture à l'arrêt plusieurs semaines : branche un chargeur de temps en temps"
+        }
+      ]
+    },
+    {
+      "type": "cons",
+      "title": "Les signes <span>d'alerte</span>",
+      "items": [
+        {
+          "t": "Le démarrage difficile",
+          "d": "Le moteur peine à se lancer par temps froid : fais tester ta batterie"
+        },
+        {
+          "t": "Le voyant batterie",
+          "d": "Il s'allume par moments : fais contrôler batterie et alternateur"
+        },
+        {
+          "t": "Moins de 12,4 V",
+          "d": "Moteur éteint : batterie déchargée ou en fin de vie"
+        },
+        {
+          "t": "La décharge complète",
+          "d": "Une batterie vidée à fond est souvent abîmée pour de bon"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "title": "Le <span>verdict</span>",
+      "score": "12,6 V",
+      "text": "Moteur éteint, une batterie en forme affiche autour de 12,6 V. En dessous de 12,4 V, recharge-la ou fais-la tester.",
+      "for": "Jeune conducteur : ta batterie a plus de 4 ans et tu fais surtout des petits trajets ? Fais-la contrôler avant les grands froids."
+    },
+    {
+      "type": "cta",
+      "question": "Déjà resté en rade avec une batterie à plat ? Raconte en commentaire"
+    }
+  ],
+  "sources": "ADAC (Pannenstatistik 2026, données 2025, via auto motor und sport), UFC-Que Choisir (conseils batteries de voiture), AD (guide « Tension batterie voiture »), TCS (communiqué batteries hiver et guide « L'essentiel sur les batteries »), Touring (conseils batterie en hiver)",
+  "caption": "Batterie voiture à plat en hiver : comment l'éviter, tester la tension et reconnaître une batterie HS 🔋\n\nLa tension à vérifier au multimètre, les réflexes qui évitent la panne par grand froid et les signes qui doivent t'alerter : tout est dans le carrousel 👉\n\n🔖 Enregistre ce post avant le prochain matin de gel\n📤 Envoie-le à un pote qui laisse sa voiture dormir dehors",
+  "hashtags": [
+    "#batterievoiture",
+    "#batterieaplat",
+    "#entretienvoiture",
+    "#jeuneconducteur",
+    "#conseilauto",
+    "#hiver",
+    "#permisdeconduire",
+    "#legaragemalin"
+  ],
+  "status": "pending"
+}
