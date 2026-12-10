@@ -1,0 +1,105 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "COMPARATIF",
+      "title": "Polo 5<br><span>vs Fiesta</span>",
+      "subtitle": "Quelle citadine d'occasion pour ta première voiture ?"
+    },
+    {
+      "type": "stats",
+      "title": "Le <span>match</span>",
+      "cards": [
+        {
+          "label": "Polo 5",
+          "value": "2009 → 2017",
+          "note": "restylée en mai 2014"
+        },
+        {
+          "label": "Fiesta",
+          "value": "2008 → 2017",
+          "note": "restylage dévoilé au Mondial de Paris 2012"
+        },
+        {
+          "label": "Polo : fiabilité",
+          "value": "69 / 103",
+          "note": "avis de proprios positifs / négatifs (Fiches-auto)"
+        },
+        {
+          "label": "Fiesta : fiabilité",
+          "value": "63 / 23",
+          "note": "avis de proprios positifs / négatifs (Fiches-auto)"
+        }
+      ]
+    },
+    {
+      "type": "pros",
+      "title": "Les <span>+</span>",
+      "items": [
+        {
+          "t": "Fiesta : proprios contents",
+          "d": "Près de 3 avis positifs sur 4 pour la fiabilité"
+        },
+        {
+          "t": "Fiesta : entretien moins cher",
+          "d": "32 avis positifs sur le coût d'entretien, contre 10 négatifs"
+        },
+        {
+          "t": "Polo : tenue de route",
+          "d": "Comportement routier exemplaire, voiture de l'année 2009"
+        },
+        {
+          "t": "Polo : finition soignée",
+          "d": "Très appréciable dès que tu dépasses la finition Trendline"
+        }
+      ]
+    },
+    {
+      "type": "cons",
+      "title": "Les <span>pièges</span>",
+      "items": [
+        {
+          "t": "Polo 1.2 TSI",
+          "d": "Chaîne de distribution qui peut se détendre : demande l'historique"
+        },
+        {
+          "t": "Polo 1.2 TDI 75 ch",
+          "d": "Vanne EGR et filtre à particules : les pannes les plus citées"
+        },
+        {
+          "t": "Fiesta 1.0 EcoBoost",
+          "d": "Courroie qui baigne dans l'huile et peut se déliter : factures obligatoires"
+        },
+        {
+          "t": "Fiesta 1.4 TDCi",
+          "d": "Injection : 28 pannes citées sur 98 avis de propriétaires"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "title": "Le <span>verdict</span>",
+      "score": "FIESTA",
+      "text": "Des proprios bien plus satisfaits de la fiabilité et un entretien jugé moins cher. La Polo gagne sur la finition, mais fais vérifier son moteur.",
+      "for": "Tu veux une première voiture simple et pas chère à entretenir. Sur une 1.0 EcoBoost, pas d'achat sans les factures d'entretien."
+    },
+    {
+      "type": "cta",
+      "question": "Team Polo ou team Fiesta ? Dis-le en commentaire"
+    }
+  ],
+  "sources": "Fiches-auto.fr (fiabilité et pannes Volkswagen Polo V et Ford Fiesta 2008-2017, avis de propriétaires ; essai Polo V ; fiche 1.0 EcoBoost 100 ; article « Fiabilité du 1.0 EcoBoost »), L'argus (Volkswagen Polo 2014 : petits moteurs, bel équipement)",
+  "caption": "Polo 5 ou Ford Fiesta d'occasion : laquelle choisir comme première voiture pour un jeune conducteur ? 🚗\n\nDeux citadines qu'on trouve partout, mais pas les mêmes pièges : chaîne de distribution sur la Polo 1.2 TSI, vanne EGR sur le 1.2 TDI, courroie dans l'huile sur la Fiesta 1.0 EcoBoost. Le match est dans le carrousel 👉\n\n🔖 Enregistre ce post avant d'acheter ta première voiture\n📤 Envoie-le à un pote qui hésite entre les deux",
+  "hashtags": [
+    "#volkswagenpolo",
+    "#fordfiesta",
+    "#voitureoccasion",
+    "#premierevoiture",
+    "#jeuneconducteur",
+    "#citadine",
+    "#conseilauto",
+    "#astuceauto",
+    "#legaragemalin"
+  ],
+  "status": "pending"
+}
