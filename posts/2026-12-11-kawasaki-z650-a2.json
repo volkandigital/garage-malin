@@ -1,0 +1,104 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "FICHE MOTO A2",
+      "title": "Kawasaki<br><span>Z650</span>",
+      "subtitle": "La roadster A2 qui te suit après le permis A ?"
+    },
+    {
+      "type": "stats",
+      "title": "L'<span>essentiel</span>",
+      "cards": [
+        {
+          "label": "Moteur",
+          "value": "649 cm³",
+          "note": "Bicylindre en ligne, refroidi par liquide"
+        },
+        {
+          "label": "Puissance",
+          "value": "68 ch",
+          "note": "Bridée à 47,5 ch (35 kW) pour le A2"
+        },
+        {
+          "label": "Poids",
+          "value": "187 kg",
+          "note": "tous pleins faits (188 kg dès 2020)"
+        },
+        {
+          "label": "Selle",
+          "value": "790 mm",
+          "note": "Réservoir de 15 L"
+        }
+      ]
+    },
+    {
+      "type": "pros",
+      "title": "Les <span>+</span>",
+      "items": [
+        {
+          "t": "Elle évolue avec toi",
+          "d": "47,5 ch en A2, puis 68 ch débridée au permis A"
+        },
+        {
+          "t": "Facile à prendre en main",
+          "d": "Selle à 790 mm, moto légère et tolérante selon les proprios"
+        },
+        {
+          "t": "Sobre et fiable",
+          "d": "4,3 L/100 km (cycle WMTC) et un entretien réputé peu cher"
+        },
+        {
+          "t": "Écran TFT dès 2020",
+          "d": "Couleur et Bluetooth, avec l'appli Kawasaki Rideology"
+        }
+      ]
+    },
+    {
+      "type": "cons",
+      "title": "À <span>vérifier</span>",
+      "items": [
+        {
+          "t": "Attestation de bridage",
+          "d": "Exige le papier qui prouve le kit 35 kW"
+        },
+        {
+          "t": "Suspensions basiques",
+          "d": "Jugées molles, seul l'arrière se règle (précharge)"
+        },
+        {
+          "t": "Peu pratique",
+          "d": "Pas de prise USB ni 12 V, poignées passager limites"
+        },
+        {
+          "t": "Grands gabarits",
+          "d": "Au-delà d'1,85 m, position jugée inconfortable"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "title": "Le <span>verdict</span>",
+      "score": "8",
+      "text": "Facile en A2 et assez de moteur pour la garder après : un achat qui dure.",
+      "for": "Jeune permis A2 qui veut garder sa moto au passage du A. Vise une 2020 ou plus récente pour l'écran TFT."
+    },
+    {
+      "type": "cta",
+      "question": "Z650, MT-07 ou CB500F pour ton A2 ? Dis-le en commentaire"
+    }
+  ],
+  "sources": "Motoplanete (fiches Kawasaki Z 650 2018 et 2022), Moto-Net (fiche technique Z650 2024), Kawasaki UK (fiche Z650 2025), Caradisiac (essai Z650 2020 et vlog Z 650 en A2), 1000PS (forces et faiblesses de la Z650, avis de propriétaires)",
+  "caption": "Kawasaki Z650 occasion pour le permis A2 : la bonne première moto ? 🏍️\n\n47,5 ch bridée en A2, 68 ch une fois débridée, selle à 790 mm et 4,3 L/100 km. Mais attention aux suspensions basiques et demande toujours l'attestation de bridage. Tout est dans le carrousel 👉\n\n🔖 Enregistre ce post pour ton prochain achat\n📤 Envoie-le à un pote qui passe son permis moto",
+  "hashtags": [
+    "#z650",
+    "#kawasakiz650",
+    "#permisa2",
+    "#motoa2",
+    "#jeunemotard",
+    "#premieremoto",
+    "#motooccasion",
+    "#legaragemalin"
+  ],
+  "status": "pending"
+}
