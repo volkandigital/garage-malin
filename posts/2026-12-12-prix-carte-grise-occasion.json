@@ -1,0 +1,104 @@
+{
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "VRAIS COÛTS",
+      "title": "Carte grise<br><span>le vrai prix</span>",
+      "subtitle": "Combien tu paies vraiment pour ta voiture d'occasion en 2026 ?"
+    },
+    {
+      "type": "stats",
+      "title": "Les <span>chiffres</span>",
+      "cards": [
+        {
+          "label": "Cheval fiscal",
+          "value": "42 à 60 €",
+          "note": "selon ta région en métropole (60 € = plafond légal)"
+        },
+        {
+          "label": "Frais fixes",
+          "value": "13,76 €",
+          "note": "taxe fixe de 11 € + 2,76 € d'acheminement"
+        },
+        {
+          "label": "Plus de 10 ans",
+          "value": "-50 %",
+          "note": "sur la taxe régionale d'une voiture"
+        },
+        {
+          "label": "Délai",
+          "value": "1 mois",
+          "note": "après l'achat pour la mettre à ton nom"
+        }
+      ]
+    },
+    {
+      "type": "pros",
+      "title": "Les <span>bons plans</span>",
+      "items": [
+        {
+          "t": "Une voiture de plus de 10 ans",
+          "d": "7 CV en Bretagne : 223,76 € au lieu de 433,76 €"
+        },
+        {
+          "t": "Vise les petits chevaux",
+          "d": "Une 4 CV au lieu d'une 7 CV : 180 € de moins à 60 € le cheval"
+        },
+        {
+          "t": "Passe par l'ANTS",
+          "d": "Démarche gratuite sur le site officiel : tu ne paies que les taxes"
+        },
+        {
+          "t": "Tu peux rouler tout de suite",
+          "d": "Le coupon de l'ancienne carte grise te couvre pendant 1 mois"
+        }
+      ]
+    },
+    {
+      "type": "cons",
+      "title": "Les <span>pièges</span>",
+      "items": [
+        {
+          "t": "Les sites payants",
+          "d": "Ils ajoutent des frais de service et imitent parfois le site officiel"
+        },
+        {
+          "t": "Le retard",
+          "d": "Au-delà d'1 mois : amende de 135 € (90 € si tu paies vite)"
+        },
+        {
+          "t": "Les motos",
+          "d": "Pas de réduction de 50 % pour une moto de plus de 10 ans"
+        },
+        {
+          "t": "Ta région décide",
+          "d": "C'est ton adresse qui fixe le tarif, pas celle du vendeur"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "title": "Le <span>budget type</span>",
+      "score": "254 €",
+      "text": "Une 4 CV de moins de 10 ans, région à 60 € : 253,76 € pile. Plus de 10 ans : 133,76 €.",
+      "for": "Calcule la carte grise avant de négocier, et fais-la sur ants.gouv.fr."
+    },
+    {
+      "type": "cta",
+      "question": "Combien t'a coûté ta carte grise ? Dis-le en commentaire avec ta région"
+    }
+  ],
+  "sources": "Service-Public.fr (coût de la carte grise), UFC-Que Choisir (tarifs 2026 par région, sites trompeurs), eplaque.fr (véhicules de plus de 10 ans), Legipermis (délai et amende)",
+  "caption": "Prix carte grise 2026 voiture d'occasion : combien ça coûte vraiment ? 🚗\n\nDe 42 à 60 € le cheval fiscal selon ta région, 13,76 € de frais fixes, -50 % pour une voiture de plus de 10 ans et 1 mois pour faire la démarche. Les bons plans et les pièges sont dans le carrousel 👉\n\n🔖 Enregistre ce post avant d'acheter ta voiture\n📤 Envoie-le à un pote qui cherche sa première caisse",
+  "hashtags": [
+    "#cartegrise",
+    "#prixcartegrise",
+    "#chevalfiscal",
+    "#voitureoccasion",
+    "#premierevoiture",
+    "#jeuneconducteur",
+    "#ants",
+    "#legaragemalin"
+  ],
+  "status": "pending"
+}
